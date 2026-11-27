@@ -283,14 +283,13 @@
 .team.flipteam { grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: stretch; gap: 18px; }
 .fcard { aspect-ratio: 3 / 4.55; min-width: 0; }
 .fcard-front .ph { position: relative; flex: 1 1 auto; min-height: 0; }
-/* Enquadramento individual das fotos da equipe: mantém os rostos centralizados
-   e aproxima a altura visual entre retratos feitos em orientações diferentes. */
-.fcard-front img { object-fit: cover; object-position: center 35%; }
-.fcard-front img.photo-anna { object-position: center 31%; }
-.fcard-front img.photo-beatriz { object-position: center 29%; }
-.fcard-front img.photo-bianca { object-position: center 43%; }
-.fcard-front img.photo-carlos { object-position: center 39%; }
-.fcard-front img.photo-marcelo { object-position: center 30%; }
+/* Ajuste exclusivo do enquadramento das fotografias da equipe.
+   Mantém intactos os cartões, cores, textos, bordas e demais estilos. */
+.team.flipteam > .fcard:nth-child(1) .fcard-front img { object-position: 50% 30%; }
+.team.flipteam > .fcard:nth-child(2) .fcard-front img { object-position: 50% 32%; }
+.team.flipteam > .fcard:nth-child(3) .fcard-front img { object-position: 50% 45%; }
+.team.flipteam > .fcard:nth-child(4) .fcard-front img { object-position: 50% 45%; }
+.team.flipteam > .fcard:nth-child(5) .fcard-front img { object-position: 50% 30%; }
 .team-ribbon {
     position: absolute; z-index: 2; inset: 0 0 auto;
     min-height: 34px; display: flex; align-items: center; justify-content: center;
